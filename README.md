@@ -4,25 +4,27 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=lavrov6"><img src="https://www.gitskins.com/api/section/hero?username=lavrov6&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F121168472%3Fv%3D4" alt="lavrov6 hero visual" /></a>
 </p>
 
-**NICOLAS SAWITKO** · Frontend or full-stack engineer
+**NICOLAS SAWITKO** · Backend Software Engineer
 
 ## About
 
-Software Engineer | Backend Development | Node.js • Python • FastAPI • MySQL | Exploring Cloud &amp; DevOps 🚀
+Software Engineering graduate (Eastern Mediterranean University, 2026), now studying for an M.S. in Software Engineering. I build backend services: REST APIs, PostgreSQL databases, authentication and automated tests.
 
-- 👥 **0** followers · **0** following
+- 🔭 Currently building **[Briefwise AI](https://github.com/LAVROV6/BRIEFWISE-AI)**, an app that turns project briefs into structured requirements
+- 🌱 Learning Python with FastAPI, plus cloud and DevOps
+- 💼 Open to junior and graduate backend roles, remote or with relocation
 
 ## Stack
 
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-## Signals
-
-<table>
-<tr><td align="center"><b>3</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>24</b><br/><sub>contributions</sub></td></tr>
-</table>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ## Projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| **[Briefwise AI](https://github.com/LAVROV6/BRIEFWISE-AI)** | Turns vague software briefs into requirements, risks and stakeholder questions using Google Gemini. Layered REST API, per-user data, JWT auth, tests in CI. | Express, TypeScript, PostgreSQL, Prisma, Next.js, Vitest, GitHub Actions |
+| **[Aria Spa booking site](https://github.com/LAVROV6/SPA-WEBSITE)** | Booking website that reads Google Calendar availability, prevents double bookings, and has a Gemini FAQ chatbot. | Next.js, TypeScript, Tailwind CSS, Google Calendar API |
+| **[Choose Your Own Adventure](https://github.com/LAVROV6/choose_your_own_adventure)** *(in progress)* | Backend for an AI-generated branching story game. | Python, FastAPI, SQLAlchemy |
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/projects?username=lavrov6&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F121168472%3Fv%3D4" alt="lavrov6 projects visual" />
