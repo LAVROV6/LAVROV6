@@ -22,6 +22,7 @@ Software Engineering graduate (Eastern Mediterranean University, 2026), now stud
 
 | Project | What it is | Built with |
 |---|---|---|
+| **[Secure University HR & Payroll](https://github.com/LAVROV6/SECURE-HR-PAYROLL)** | Role-based HR and payroll system for a university (CMSE512 term project). Encrypted personal and salary data, signed requests with replay protection, TLS, audit log, two-person payroll approval. 147 backend tests plus browser tests. | Python, FastAPI, SQLAlchemy, MySQL, React, pytest, Playwright |
 | **[Briefwise AI](https://github.com/LAVROV6/BRIEFWISE-AI)** | Turns vague software briefs into requirements, risks and stakeholder questions using Google Gemini. Layered REST API, per-user data, JWT auth, tests in CI. | Express, TypeScript, PostgreSQL, Prisma, Next.js, Vitest, GitHub Actions |
 | **[Aria Spa booking site](https://github.com/LAVROV6/SPA-WEBSITE)** | Booking website that reads Google Calendar availability, prevents double bookings, and has a Gemini FAQ chatbot. | Next.js, TypeScript, Tailwind CSS, Google Calendar API |
 | **[Choose Your Own Adventure](https://github.com/LAVROV6/choose_your_own_adventure)** *(in progress)* | Backend for an AI-generated branching story game. | Python, FastAPI, SQLAlchemy |
