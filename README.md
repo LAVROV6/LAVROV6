@@ -28,7 +28,7 @@ Software Engineering graduate (Eastern Mediterranean University, 2026), now stud
 | **[Choose Your Own Adventure](https://github.com/LAVROV6/choose_your_own_adventure)** *(in progress)* | Backend for an AI-generated branching story game. | Python, FastAPI, SQLAlchemy |
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=lavrov6&theme=github-dark&v=2&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F121168472%3Fv%3D4" alt="lavrov6 projects visual" />
+  <img src="https://www.gitskins.com/api/section/projects?username=lavrov6&theme=github-dark&v=3&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F121168472%3Fv%3D4" alt="lavrov6 projects visual" />
 </p>
 
 ## Contact
